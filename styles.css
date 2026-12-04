@@ -650,3 +650,18 @@ h1 { font-family: var(--display); font-size: 55.2px; letter-spacing: -0.06em; li
   .faq-section, .final-cta-section { padding-left: 18px; padding-right: 18px; }
   .faq-item p, .final-cta-body { font-size: 16px; }
 }
+
+.site-footer { background: var(--navy); border-top: 1px solid rgba(255,255,255,.12); color: rgba(255,255,255,.72); padding: 58px 7vw 26px; }
+.site-footer-grid { display: grid; gap: 52px; grid-template-columns: 1.5fr 1fr 1fr; margin: 0 auto; max-width: 1180px; }
+.site-footer-brand { max-width: 300px; }
+.site-footer-logo { align-items: center; color: var(--white); display: inline-flex; font-family: var(--display); font-size: 16px; font-weight: 700; gap: 10px; text-decoration: none; white-space: nowrap; }
+.site-footer-logo .legal-brand-mark { align-items: center; background: var(--navy); border-radius: 8px; color: var(--lime); display: inline-flex; font-size: 13px; height: 28px; justify-content: center; width: 28px; }
+.site-footer-brand > p, .site-footer-column p { font-size: 15px; line-height: 1.55; margin: 18px 0 0; }
+.site-footer-column h2 { color: var(--white); font-family: var(--display); font-size: 15px; margin: 0 0 18px; }
+.site-footer nav { display: flex; flex-direction: column; gap: 12px; }
+.site-footer a { color: inherit; font-size: 14px; text-decoration: none; }
+.site-footer a:hover { color: var(--lime); }
+.site-footer-bottom { border-top: 1px solid rgba(255,255,255,.08); margin: 44px auto 0; max-width: 1180px; padding-top: 20px; }
+.site-footer-bottom p { font-size: 13px; margin: 0; }
+@media (max-width: 700px) { .site-footer { padding: 46px 24px 24px; } .site-footer-grid { gap: 34px; grid-template-columns: 1fr 1fr; } .site-footer-brand { grid-column: 1 / -1; max-width: 420px; } }
+@media (max-width: 480px) { .site-footer-grid { grid-template-columns: 1fr; } .site-footer-brand { grid-column: auto; } }

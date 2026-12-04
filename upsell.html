@@ -8,7 +8,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Sora:wght@500;600;700;800&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="upsell.css" />
+    <link rel="stylesheet" href="upsell.css?v=final-link-size-3" />
   </head>
   <body>
     <main class="upsell-page">
@@ -183,8 +183,9 @@
             <li>Meeting Reminders</li>
             <li>Commercial License included</li>
           </ul>
-          <div class="upgrade-price"><span>Normal price: $497</span><b>TODAY: $127</b><small>74% Off · One-time payment. No monthly fees</small></div>
+          <div class="upgrade-price"><span>Normal price: <del>$497</del></span><b>TODAY: $127</b><small>74% Off · One-time payment. No monthly fees</small></div>
           <a class="primary-button" href="#offer">Get Instant Access Now! <span>↗</span></a>
+          <p class="no-thanks-link">No thanks, I’ll skip AI Client Finder and search for prospects manually</p>
         </div>
       </section>
 
@@ -204,10 +205,39 @@
           <h2 id="final-cta-title">Say Goodbye to Hours of Research &amp; Scraping Dead Leads.</h2>
           <p>Let your AI agent find prospects, gather their contact details, and help prepare your outreach.. while you focus on selling your services.</p>
           <div class="final-cta-price">Just $127 <span>(Regular price: <del>$497</del>)</span></div>
-          <a class="primary-button" href="#offer">Yes, Give Me AI Client Finder Access <span>↗</span></a>
           <small>One-time Payment. No Monthly Fee</small>
+          <a class="primary-button" href="#offer">Yes, Give Me AI Client Finder Access <span>↗</span></a>
+          <p class="no-thanks-link">No thanks, I’ll skip AI Client Finder and search for prospects manually</p>
         </div>
       </section>
     </main>
+
+    <footer class="site-footer">
+      <div class="site-footer-grid">
+        <div class="site-footer-brand">
+          <a class="legal-brand site-footer-logo" href="upsell.html" aria-label="Agency Box home">
+            <span class="legal-brand-mark" aria-hidden="true">A</span>
+            <span>Agency Box</span>
+          </a>
+          <p>Done-for-you agency systems, tools, and AI solutions to help you launch, sell, and grow.</p>
+        </div>
+        <div class="site-footer-column">
+          <h2>Legal</h2>
+          <nav aria-label="Legal footer links">
+            <a href="legal.html#terms">Terms &amp; Conditions</a>
+            <a href="legal.html#privacy">Privacy Policy</a>
+            <a href="legal.html#disclaimer">Disclaimer</a>
+            <a href="legal.html#refunds">Refund Policy</a>
+            <a href="legal.html#cookies">Cookie Policy</a>
+          </nav>
+        </div>
+        <div class="site-footer-column">
+          <h2>Support</h2>
+          <p><a href="mailto:[Support Email]">[Support Email]</a></p>
+        </div>
+      </div>
+      <div class="site-footer-bottom"><p>© <span class="current-year">2026</span> Agency Box</p></div>
+    </footer>
+    <script>document.querySelectorAll('.current-year').forEach((year) => { year.textContent = new Date().getFullYear(); });</script>
   </body>
 </html>
