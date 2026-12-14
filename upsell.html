@@ -8,11 +8,11 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Sora:wght@500;600;700;800&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="upsell.css?v=final-link-size-3" />
+    <link rel="stylesheet" href="upsell.css?v=hero-copy-3" />
   </head>
   <body>
     <main class="upsell-page">
-      <div class="purchase-access-message">Your login access is on it's way. Before you go, checkout this special oportunity. You're only going to see it this one-time!</div>
+      <p class="purchase-access-message" id="purchase-access-message" role="note"><span class="purchase-access-message-text" id="purchase-access-message-text">Your login access is on it's way. Before you go, checkout this special oportunity. You're only going to see it this one-time!</span></p>
 
       <section class="upsell-hero" id="top" aria-labelledby="hero-title">
         <div class="hero-ambient hero-ambient-blue" aria-hidden="true"></div>
@@ -22,9 +22,9 @@
         <div class="hero-layout">
           <div class="hero-copy">
             <h1 id="hero-title" class="hero-lead">Find your ideal clients in any niche <span>in <em>under 5 minutes</em> using AI.</span></h1>
-            <p class="hero-body">Search with any keyword. Uncover hot business leads, gather their contact details, and start conversations without hours of manual research.</p>
+            <p class="hero-body">Search using any keyword, uncover qualified prospects in any location, and start conversations without hours of manual research.</p>
             <div class="hero-content-box" role="group" aria-label="Hero content box">
-              <div class="media-placeholder" aria-label="AI Client Finder hero preview"><img src="assets/hero-refined.png" alt="AI Client Finder on a laptop with contact search panels" /></div>
+              <div class="media-placeholder" aria-label="AI Client Finder hero preview"><img src="assets/hero-refined-membership.png" alt="AI Client Finder on a laptop with Lead finder results and hiring controls" /></div>
               <div class="feature-points">
                 <ul>
                   <li>Find businesses that fit the services you sell by searching any niche, industry, or keyword.</li>
@@ -63,10 +63,10 @@
 
       <section class="finder-intro-section" aria-labelledby="finder-intro-title">
         <div class="finder-intro-copy">
-          <p class="section-kicker">INTRODUCING</p>
+          <p class="section-kicker" id="finder-intro-kicker" role="group" aria-label="Introducing">INTRODUCING</p>
           <h2 id="finder-intro-title">AI Client Finder</h2>
           <p class="finder-intro-lead">AI Agent that helps you to find &amp; target clients anywhere (any niche or location).</p>
-          <div class="finder-demo-placeholder" aria-label="AI Client Finder product introduction preview"><img src="assets/product-intro-light-transparent-preview.png" alt="AI Client Finder light-theme product preview with monitor, laptop, floating screens, and product box" /></div>
+          <div class="finder-demo-placeholder" aria-label="AI Client Finder product introduction preview"><img src="assets/product-intro-membership.png" alt="AI Client Finder product preview with Lead finder results, hiring criteria, and search limits" /></div>
           <p class="finder-intro-body">Enter any keyword related to the business you want to reach, and your agent automatically finds matching prospects from a large database of business owners.</p>
           <div class="finder-intro-divider" role="separator" aria-label="Finder intro divider"></div>
           <a class="secondary-button" href="#steps">Yes, Give Me The AI Client Finder Upgrade <b aria-hidden="true">↗</b></a>
@@ -75,32 +75,32 @@
 
       <section class="finder-steps-section" id="steps" aria-labelledby="finder-steps-title">
         <div class="steps-intro-copy">
-          <h2 id="finder-steps-title">It’s Easy to Use - Only 3 Steps</h2>
+          <h2 id="finder-steps-title">Find Potential Clients in 3 Simple Steps</h2>
         </div>
         <div class="finder-steps-grid">
           <article class="finder-step-card">
             <div class="finder-step-copy">
               <span>STEP 01</span>
-              <h3>Enter Your Keyword</h3>
-              <p>Tell your agent the niche, industry, or type of business you want to target.</p>
+              <h3>Enter Your Search Criteria</h3>
+              <p>Enter job titles and keywords related to your service. Then choose your preferred industries, locations, and any additional filters.</p>
             </div>
-            <div class="step-media-placeholder" aria-label="Step one media placeholder">IMAGE PLACEHOLDER</div>
+            <div class="step-media-placeholder" aria-label="Step one interface preview"><img src="assets/step-1-browser.png" alt="AI Client Finder hiring criteria and search limits interface" /></div>
           </article>
           <article class="finder-step-card">
             <div class="finder-step-copy">
               <span>STEP 02</span>
-              <h3>Get Your Prospects &amp; Contact Details</h3>
-              <p>Let it search the database and enrich matching prospects with available owner names, emails, phone numbers, websites, and social profiles.</p>
+              <h3>Get Matching Results</h3>
+              <p>AI Client Finder searches multiple platforms and returns relevant job listings within seconds. Review each result and visit the original listing for contact information.</p>
             </div>
-            <div class="step-media-placeholder" aria-label="Step two media placeholder">IMAGE PLACEHOLDER</div>
+            <div class="step-media-placeholder" aria-label="Step two interface preview"><img src="assets/step-2-browser.png" alt="AI Client Finder matching results interface" /></div>
           </article>
           <article class="finder-step-card">
             <div class="finder-step-copy">
               <span>STEP 03</span>
-              <h3>Personalise Your Message &amp; Reach Out</h3>
-              <p>Use your agent to help write a message tailored to every prospect, then send it through your preferred channel.</p>
+              <h3>Add, Track &amp; Follow Up</h3>
+              <p>Add promising businesses to your lead list, move them through your acquisition pipeline, and create email sequences for consistent follow-up.</p>
             </div>
-            <div class="step-media-placeholder" aria-label="Step three media placeholder">IMAGE PLACEHOLDER</div>
+            <div class="step-media-placeholder" aria-label="Step three interface preview"><img src="assets/step-3-browser.png" alt="AI Client Finder leads pipeline interface" /></div>
           </article>
         </div>
       </section>
@@ -110,7 +110,18 @@
           <h2 id="demo-proof-title">Don’t Take My Word. See For Yourself.</h2>
           <p>Watch how we use an AI Agent to generate quality leads from a simple keyword.</p>
         </div>
-        <div class="demo-video-placeholder" aria-label="Demo video placeholder">DEMO VIDEO PLACEHOLDER</div>
+        <div class="demo-video-placeholder" id="demo-video-container" role="group" aria-label="AI Client Finder demo video">
+          <iframe
+            id="demo-video-frame"
+            src="https://player.vimeo.com/video/1254498097?title=0&amp;byline=0&amp;portrait=0&amp;dnt=1"
+            title="AI Client Finder demo video"
+            allow="autoplay; fullscreen; picture-in-picture"
+            allowfullscreen
+          ></iframe>
+          <button class="demo-video-play" id="demo-video-play" type="button" aria-label="Play AI Client Finder demo video">
+            <span aria-hidden="true">▶</span>
+          </button>
+        </div>
       </section>
 
       <section class="niche-section" aria-labelledby="niche-title">
@@ -134,23 +145,28 @@
         </div>
         <div class="finder-benefits-grid">
           <article class="finder-benefit-row finder-benefit-row-01">
-            <div class="finder-benefit-copy"><span>01</span><h3>Targeted Prospect Search</h3><p>Find businesses that match the service you want to sell. Enter a niche, industry, or keyword, and let your agent search a large business database – saving you from hunting through websites and social platforms one business at a time.</p></div>
-            <div class="finder-benefit-media" aria-label="Targeted prospect search interface preview"><img src="assets/feature1.png" alt="AI Client Finder targeted prospect search interface" /></div>
+            <div class="finder-benefit-copy"><span>01</span><h3>Multi-Platform Opportunity Search</h3><p>AI Client Finder searches multiple online platforms simultaneously and brings relevant listings into one place. Instead of spending hours checking different platforms, you can focus on businesses already showing a need for your service.</p></div>
+            <div class="finder-benefit-media" aria-label="Multi-platform opportunity search interface preview"><img src="assets/feature-01-search.png" alt="AI Client Finder multi-platform opportunity search interface with a highlighted matching result" /></div>
             <div class="finder-benefit-divider finder-benefit-divider-01" role="separator" aria-label="Feature divider 01"></div>
           </article>
           <article class="finder-benefit-row finder-benefit-row-02">
-            <div class="finder-benefit-copy"><span>02</span><h3>Deep Contact Enrichment</h3><p>Go beyond a business name. Uncover available owner names, email addresses, phone numbers, websites, and social profiles, giving you more ways to reach prospects and useful context before you approach them.</p></div>
-            <div class="finder-benefit-media" aria-label="Deep contact enrichment interface preview"><img src="assets/feature2.png" alt="AI Client Finder contact enrichment results interface" /></div>
+            <div class="finder-benefit-copy"><span>02</span><h3>Precision Targeting &amp; Filters</h3><p>Search using multiple job titles and keywords, then refine the results by industry, country, region, city, and other available filters. This helps you remove irrelevant listings and concentrate on prospects that closely match what your agency offers.</p></div>
+            <div class="finder-benefit-media" aria-label="Precision targeting and filters interface preview"><img src="assets/feature-02-targeting.png" alt="AI Client Finder precision targeting and filters interface with emphasized search criteria" /></div>
             <div class="finder-benefit-divider finder-benefit-divider-02" role="separator" aria-label="Feature divider 02"></div>
           </article>
           <article class="finder-benefit-row finder-benefit-row-03">
-            <div class="finder-benefit-copy"><span>03</span><h3>Personalised Outreach</h3><p>Use what your agent finds to help write messages tailored to each prospect. Spend less time researching and figuring out your opening, then send the message yourself through your preferred channel.</p></div>
-            <div class="finder-benefit-media" aria-label="Personalised outreach interface preview"><img src="assets/feature3.png" alt="AI Client Finder personalised outreach interface" /></div>
+            <div class="finder-benefit-copy"><span>03</span><h3>Visual Prospect Pipeline</h3><p>See every business you’re speaking with and where each one currently sits in your acquisition pipeline. As conversations progress, move prospects through the different stages so you always know who needs a follow-up, proposal, or next action.</p></div>
+            <div class="finder-benefit-media" aria-label="Visual prospect pipeline interface preview"><img src="assets/feature-03-pipeline.png" alt="AI Client Finder visual prospect pipeline with highlighted stages" /></div>
             <div class="finder-benefit-divider finder-benefit-divider-03" role="separator" aria-label="Feature divider 03"></div>
           </article>
           <article class="finder-benefit-row finder-benefit-row-04">
-            <div class="finder-benefit-copy"><span>04</span><h3>Meeting Scheduling &amp; Reminders</h3><p>Once you’ve agreed on a meeting with a prospect, share the details with your agent. With your meeting app connected, it helps schedule the meeting and set reminders, so you can focus on preparing for the conversation.</p></div>
-            <div class="finder-benefit-media" aria-label="Meeting scheduling and reminders interface preview"><img src="assets/feature4.png" alt="AI Client Finder meeting scheduling and reminders interface" /></div>
+            <div class="finder-benefit-copy"><span>04</span><h3>Flexible Lead Importing</h3><p>Import an existing list through a CSV file or add prospects manually. This allows you to manage leads from other platforms and sources alongside the businesses discovered through AI Client Finder—without relying on scattered spreadsheets.</p></div>
+            <div class="finder-benefit-media" aria-label="Flexible lead importing interface preview"><img src="assets/feature-04-importing.png" alt="AI Client Finder pipeline with Import prospects and Add prospect cards" /></div>
+            <div class="finder-benefit-divider finder-benefit-divider-04" role="separator" aria-label="Feature divider 04"></div>
+          </article>
+          <article class="finder-benefit-row finder-benefit-row-05">
+            <div class="finder-benefit-copy"><span>05</span><h3>Email Follow-Up Sequences</h3><p>Create email follow-up sequences that keep conversations moving even when prospects don’t respond immediately. Reconnect with interested businesses, revive stalled discussions, and prevent promising prospects from being forgotten after the first message.</p></div>
+            <div class="finder-benefit-media" aria-label="Email follow-up sequences interface preview"><img src="assets/feature-05-follow-up.png" alt="AI Client Finder follow-up sequence with highlighted email step and Add step control" /></div>
           </article>
         </div>
       </section>
@@ -215,9 +231,9 @@
     <footer class="site-footer">
       <div class="site-footer-grid">
         <div class="site-footer-brand">
-          <a class="legal-brand site-footer-logo" href="upsell.html" aria-label="Agency Box home">
+          <a class="legal-brand site-footer-logo" href="upsell.html" aria-label="AI Agency home">
             <span class="legal-brand-mark" aria-hidden="true">A</span>
-            <span>Agency Box</span>
+            <span>AI Agency</span>
           </a>
           <p>Done-for-you agency systems, tools, and AI solutions to help you launch, sell, and grow.</p>
         </div>
@@ -236,8 +252,16 @@
           <p><a href="mailto:[Support Email]">[Support Email]</a></p>
         </div>
       </div>
-      <div class="site-footer-bottom"><p>© <span class="current-year">2026</span> Agency Box</p></div>
+      <div class="site-footer-bottom"><p>© <span class="current-year">2026</span> AI Agency</p></div>
     </footer>
-    <script>document.querySelectorAll('.current-year').forEach((year) => { year.textContent = new Date().getFullYear(); });</script>
+    <script>
+      document.querySelectorAll('.current-year').forEach((year) => { year.textContent = new Date().getFullYear(); });
+      const demoVideoFrame = document.getElementById('demo-video-frame');
+      const demoVideoPlay = document.getElementById('demo-video-play');
+      demoVideoPlay?.addEventListener('click', () => {
+        demoVideoFrame?.contentWindow?.postMessage({ method: 'play' }, 'https://player.vimeo.com');
+        demoVideoPlay.classList.add('is-hidden');
+      });
+    </script>
   </body>
 </html>

@@ -1,0 +1,236 @@
+.thankyou-page {
+  background: #061c17;
+  color: #0b1324;
+  min-width: 320px;
+}
+
+.thankyou-hero {
+  background: linear-gradient(135deg, #0b2a22 0%, #12352b 100%);
+  color: #ffffff;
+  min-height: 100vh;
+  overflow: hidden;
+  padding: 34px 24px 110px;
+  position: relative;
+}
+
+.thankyou-shell {
+  margin: 0 auto;
+  max-width: 920px;
+  position: relative;
+  z-index: 2;
+}
+
+.thankyou-brand {
+  align-items: center;
+  color: #ffffff;
+  display: inline-flex;
+  font-family: var(--display);
+  font-size: 16px;
+  font-weight: 700;
+  gap: 10px;
+  letter-spacing: -0.03em;
+}
+
+.thankyou-brand-mark {
+  align-items: center;
+  background: #c7f36b;
+  border-radius: 8px;
+  display: inline-flex;
+  gap: 3px;
+  height: 30px;
+  justify-content: center;
+  width: 30px;
+}
+
+.thankyou-brand-mark i {
+  background: #0b2a22;
+  display: block;
+  height: 17px;
+  transform: skew(-24deg);
+  width: 5px;
+}
+
+.thankyou-footer-logo .thankyou-brand-mark { height: 28px; width: 28px; }
+.thankyou-footer-logo .thankyou-brand-mark i { height: 15px; width: 4px; }
+
+.thankyou-card {
+  background: #f7f8f2;
+  border: 1px solid rgba(199, 243, 107, 0.62);
+  border-radius: 28px;
+  box-shadow: 0 30px 90px rgba(11, 42, 34, 0.18);
+  color: #0b1324;
+  margin: 72px auto 0;
+  max-width: 820px;
+  padding: clamp(42px, 7vw, 76px);
+  text-align: center;
+  font-size: 20px;
+}
+
+.thankyou-kicker,
+.thankyou-section-kicker {
+  color: #315b4d;
+  font-family: var(--mono);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  margin: 0;
+}
+
+.thankyou-congratulations {
+  display: table;
+  font-size: 22px;
+  margin: 0 auto;
+  padding: 8px 12px;
+  position: relative;
+  z-index: 3;
+}
+
+.thankyou-congratulations .thankyou-kicker { font-size: 22px; margin-top: -23px; }
+
+.thankyou-card h1 {
+  font-size: 55px;
+  line-height: 0.98;
+  margin: 15px auto 0;
+  max-width: 650px;
+}
+
+.thankyou-intro {
+  color: #657086;
+  font-size: 18px;
+  line-height: 1.55;
+  margin: 11px auto 0;
+  max-width: 550px;
+}
+
+.thankyou-divider {
+  background: rgba(49, 91, 77, 0.2);
+  height: 1px;
+  margin: 44px auto 38px;
+  max-width: 650px;
+}
+
+.thankyou-next {
+  max-width: 622px;
+  text-align: left;
+  width: 100%;
+}
+
+.thankyou-steps {
+  display: grid;
+  gap: 15px;
+  margin-top: 22px;
+}
+
+.thankyou-step {
+  align-items: flex-start;
+  display: grid;
+  gap: 18px;
+  grid-template-columns: 42px 1fr;
+}
+
+.thankyou-step-number {
+  color: #315b4d;
+  font-family: var(--mono);
+  font-size: 13px;
+  font-weight: 700;
+  padding-top: 4px;
+}
+
+.thankyou-step p,
+.thankyou-help p {
+  color: #4e5d79;
+  font-size: 17px;
+  line-height: 1.55;
+  margin: 0;
+}
+
+.thankyou-notice {
+  background: #12352b;
+  border-radius: 16px;
+  color: #ffffff;
+  margin-top: 47px;
+  padding: 20px 24px;
+  text-align: left;
+}
+
+.thankyou-notice p {
+  color: rgba(255, 255, 255, 0.82);
+  font-size: 16px;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.thankyou-help {
+  align-items: end;
+  background: #edf3eb;
+  border: 1px solid rgba(49, 91, 77, 0.18);
+  border-radius: 18px;
+  display: grid;
+  gap: 20px;
+  grid-template-columns: 1fr auto;
+  margin-top: 34px;
+  padding: 28px;
+  text-align: left;
+  max-width: 622px;
+  width: 100%;
+}
+
+.thankyou-help h2 {
+  color: #0b1324;
+  font-family: var(--display);
+  font-size: 25px;
+  letter-spacing: -0.05em;
+  margin: 0 0 8px;
+}
+
+.thankyou-help p {
+  color: #0b1324;
+  font-weight: 600;
+  max-width: 347px;
+  width: 100%;
+}
+
+.thankyou-support-link {
+  color: #315b4d;
+  font-family: var(--display);
+  font-size: 14px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.thankyou-support-link span { font-size: 18px; margin-left: 6px; }
+
+.thankyou-orbit {
+  border: 1px solid rgba(199, 243, 107, 0.22);
+  border-radius: 50%;
+  pointer-events: none;
+  position: absolute;
+}
+
+.thankyou-orbit-one { height: 560px; right: -220px; top: -170px; width: 560px; }
+.thankyou-orbit-two { bottom: -300px; height: 500px; left: -180px; width: 500px; }
+.thankyou-grid {
+  background-image: linear-gradient(rgba(199,243,107,.07) 1px, transparent 1px), linear-gradient(90deg, rgba(199,243,107,.07) 1px, transparent 1px);
+  background-size: 44px 44px;
+  height: 520px;
+  opacity: .55;
+  position: absolute;
+  right: 0;
+  top: 0;
+  width: 52%;
+}
+
+.thankyou-page .site-footer {
+  background: #061c17;
+  border-top-color: rgba(199,243,107,.28);
+}
+
+@media (max-width: 700px) {
+  .thankyou-hero { padding: 24px 18px 76px; }
+  .thankyou-card { margin-top: 48px; padding: 38px 24px; }
+  .thankyou-card h1 { font-size: 42px; }
+  .thankyou-intro { font-size: 20px; }
+  .thankyou-step p, .thankyou-help p { font-size: 16px; }
+  .thankyou-help { grid-template-columns: 1fr; }
+  .thankyou-support-link { white-space: normal; }
+}
