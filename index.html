@@ -8,7 +8,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Sora:wght@500;600;700;800&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="styles.css?v=footer-final" />
+    <link rel="stylesheet" href="styles.css?v=demo-copy-bonuses" />
   </head>
   <body>
     <main class="page-shell">
@@ -23,7 +23,7 @@
           <p class="hero-subhead">Get Four Done-For-You Agency Kits With Complete Assets That Let You Talk to Clients and Close Deals Effortlessly.</p>
           <div class="offer-preview" id="inside">
             <div class="offer-product-visual">
-              <img src="assets/hero-product-composition.png" alt="AI Agency Box package with agency website, client proposal, client audit, and client outreach assets" />
+              <img src="assets/hero-product-composition-v2.png" alt="AI Agency Box package with the live agency dashboard, client proposal, client audit, and client outreach assets" />
             </div>
             <ul class="offer-points" aria-label="What is included in the AI Agency Box">
               <li><span class="checkmark" aria-hidden="true">✓</span><span>FOUR Fully Built Agency Kits in One Stunning Package</span></li>
@@ -94,7 +94,7 @@
           <p class="section-kicker">Introducing..</p>
           <h2 id="product-intro-title">AI Agency Box</h2>
           <div class="product-image-placeholder">
-            <img src="assets/ai-agency-box-main-gallery-clean.png" alt="AI Agency Box shown with four ready-to-launch agency systems and included client assets" />
+            <img src="assets/ai-agency-box-product-reveal-v2.png" alt="AI Agency Box product reveal with the live agency dashboard and included client assets" />
           </div>
           <div class="product-intro-body">
             <p>Everything you need to <span class="product-intro-accent">start earning daily</span> from free AI tools you already have lying around</p>
@@ -109,9 +109,18 @@
           <h2 id="steps-title">Setup your AI Agency in Just 3 Steps</h2>
         </div>
         <div class="steps-grid">
-          <article class="step-card"><div class="step-copy"><span>Step 01</span><h3>Pick Your Agency</h3><p>Choose the service you want to sell – social media, video creation, ads creation &amp; management, or lead generation &amp; outreach. Start with one, or offer all four.</p></div><div class="step-media">Featured image / GIF placeholder</div></article>
-          <article class="step-card step-card-reverse"><div class="step-copy"><span>Step 02</span><h3>Customise &amp; Make It Yours</h3><p>Generate your website in a few clicks, then personalise your outreach messages, proposal, and contract with your agency details.</p></div><div class="step-media">Featured image / GIF placeholder</div></article>
-          <article class="step-card"><div class="step-copy"><span>Step 03</span><h3>Start Selling</h3><p>Use your ready-to-go assets to approach prospects, pitch your services, and close deals.</p></div><div class="step-media">Featured image / GIF placeholder</div></article>
+          <article class="step-card">
+            <div class="step-copy" id="step-one-copy" role="group" aria-label="Step 1 text content"><span>Step 01</span><h3>Pick Your Agency</h3><p>Choose the service you want to sell – social media, video creation, ads creation &amp; management, or lead generation &amp; outreach.</p><p>Start with one, or offer all four.</p></div>
+            <div class="step-media"><img src="assets/process-step-1.png" alt="AI Agency kit selection screen" /></div>
+          </article>
+          <article class="step-card step-card-reverse">
+            <div class="step-copy" id="step-two-copy" role="group" aria-label="Step 2 text content"><span>Step 02</span><h3>Customise &amp; Make It Yours</h3><p>Generate your website in a few clicks, then personalise your outreach messages, proposal, and contract with your agency details.</p></div>
+            <div class="step-media"><img src="assets/process-step-2.png" alt="AI Agency landing page customisation screen" /></div>
+          </article>
+          <article class="step-card">
+            <div class="step-copy" id="step-three-copy" role="group" aria-label="Step 3 text content"><span>Step 03</span><h3>Start Selling</h3><p>Use your ready-to-go assets to approach prospects, pitch your services, and close deals.</p></div>
+            <div class="step-media"><img src="assets/process-step-3.png" alt="AI Agency marketing assets screen" /></div>
+          </article>
         </div>
       </section>
 
@@ -120,7 +129,18 @@
           <h2 id="demo-title">See For Yourself. Watch the demo.</h2>
           <p>See how this dfy package takes you from zero to a ready-to-profit AI business</p>
         </div>
-        <div class="demo-placeholder" aria-label="Demo video placeholder">DEMO VIDEO PLACEHOLDER</div>
+        <div class="demo-video" id="demo-video-container" role="group" aria-label="Demo video container">
+          <iframe
+            id="demo-video-player"
+            src="https://player.vimeo.com/video/1255031492?title=0&amp;byline=0&amp;portrait=0&amp;dnt=1&amp;api=1&amp;playsinline=1"
+            title="AI Agency Box demo"
+            allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share"
+            allowfullscreen
+          ></iframe>
+          <button class="demo-play-button" type="button" aria-label="Play AI Agency Box demo" aria-controls="demo-video-player">
+            <span aria-hidden="true"></span>
+          </button>
+        </div>
       </section>
 
       <section class="agency-details" aria-labelledby="agency-details-title">
@@ -194,17 +214,34 @@
           <h2 id="bonuses-title">Get These Bonuses For Free</h2>
         </div>
         <article class="bonuses-panel">
-          <section class="bonuses-copy" id="bonus-copy-column" role="group" aria-labelledby="bonus-one-title">
-            <h3 id="bonus-one-title">Bonus #1: AI Tools Library (50+ Tools)</h3>
-            <p class="bonuses-lead"><strong>Find the Right AI Tool for Every Service You Sell</strong></p>
-            <p>Get access to a curated library of <strong>50+ free AI tools</strong> that can help you fulfil client work across all four agency models.</p>
-            <p>Use them to create social media content, produce marketing videos, generate leads and outreach campaigns, and create and manage advertisements for your clients.</p>
-            <p>No spending hours doing everything manually. No wondering which tools are available. Simply choose the service you want to deliver and find the tools you need inside the library.</p>
-            <p class="bonuses-included"><strong>Included FREE with your purchase today.</strong></p>
-          </section>
-          <figure class="bonuses-media" id="bonus-image-column" role="group" aria-label="Bonus image column">
-            <img src="assets/ai-tools-library.png" alt="Collection of AI tool icons included in the AI Tools Library bonus" />
-          </figure>
+          <div class="bonus-row" id="bonus-one-row">
+            <section class="bonuses-copy" id="bonus-copy-column" role="group" aria-labelledby="bonus-one-title">
+              <h3 id="bonus-one-title">Bonus #1: AI Tools Library (50+ Tools)</h3>
+              <p class="bonuses-lead"><strong>Find the Right AI Tool for Every Service You Sell</strong></p>
+              <p>Get access to a curated library of <strong>50+ free AI tools</strong> that can help you fulfil client work across all four agency models.</p>
+              <p>Use them to create social media content, produce marketing videos, generate leads and outreach campaigns, and create and manage advertisements for your clients.</p>
+              <p>No spending hours doing everything manually. No wondering which tools are available. Simply choose the service you want to deliver and find the tools you need inside the library.</p>
+              <p class="bonuses-included"><strong>Included FREE with your purchase today.</strong></p>
+            </section>
+            <figure class="bonuses-media" id="bonus-image-column" role="group" aria-label="Bonus 1 image column">
+              <img src="assets/ai-tools-library.png" alt="Collection of AI tool icons included in the AI Tools Library bonus" />
+            </figure>
+          </div>
+
+          <div class="bonus-divider" id="bonus-divider" role="separator" aria-label="Divider between Bonus 1 and Bonus 2" aria-orientation="horizontal"></div>
+
+          <div class="bonus-row" id="bonus-two-row">
+            <section class="bonuses-copy" id="bonus-two-copy-column" role="group" aria-labelledby="bonus-two-title">
+              <h3 id="bonus-two-title">Bonus #2: Agency Accelerator Training</h3>
+              <p class="bonuses-lead">This step-by-step training is designed to take you from complete beginner to launching and growing your own agency - even if you’ve never worked with clients before.</p>
+              <p>Inside, you’ll discover proven strategies that can land your first sale &amp; grow your agency in record time.</p>
+              <p>You’ll learn how to position your services, approach potential clients, and close deals like an expert.</p>
+              <p class="bonuses-included"><strong>No guessing what to do next. Just follow the steps and start getting profit.</strong></p>
+            </section>
+            <figure class="bonuses-media bonuses-media-roadmap" id="bonus-two-image-column" role="group" aria-label="Bonus 2 supporting graphic column">
+              <img src="assets/agency-accelerator-racetrack.svg" alt="Race-track roadmap from zero to first client to profitable agency" loading="lazy" />
+            </figure>
+          </div>
         </article>
       </section>
 
@@ -236,7 +273,8 @@
               <li>Step-by-Step Walkthrough Video</li>
               <li>Agency Rebranding &amp; Editing Rights</li>
               <li>Dedicated Customer Support</li>
-              <li>Bonuses to be added</li>
+              <li>Bonus #1 - AI Tools Library (50+ Tools)</li>
+              <li>Bonus #2 - Agency Accelerator Training</li>
             </ul>
           </div>
           <p class="bundle-offer-urgency">Limited-Time Access</p>
@@ -315,9 +353,9 @@
     <footer class="site-footer">
       <div class="site-footer-grid">
         <div class="site-footer-brand">
-          <a class="legal-brand site-footer-logo" href="index.html" aria-label="Agency Box home">
-            <span class="legal-brand-mark" aria-hidden="true">A</span>
-            <span>Agency Box</span>
+          <a class="legal-brand site-footer-logo" href="index.html" aria-label="AI Agency home">
+            <span class="legal-brand-mark" aria-hidden="true"><i></i><i></i></span>
+            <span>AI Agency</span>
           </a>
           <p>Done-for-you agency systems, tools, and AI solutions to help you launch, sell, and grow.</p>
         </div>
@@ -341,7 +379,8 @@
 
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
-    <script src="script.js"></script>
+    <script src="https://player.vimeo.com/api/player.js"></script>
+    <script src="script.js?v=vimeo-demo-play-overlay-2"></script>
     <script>document.querySelectorAll('.current-year').forEach((year) => { year.textContent = new Date().getFullYear(); });</script>
   </body>
 </html>

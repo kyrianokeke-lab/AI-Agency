@@ -81,3 +81,26 @@ document.addEventListener("DOMContentLoaded", () => {
   });
 
 });
+
+document.addEventListener("DOMContentLoaded", () => {
+  const videoContainer = document.querySelector("#demo-video-container");
+  const videoPlayer = document.querySelector("#demo-video-player");
+  const playButton = document.querySelector(".demo-play-button");
+
+  if (!videoContainer || !videoPlayer || !playButton) return;
+
+  const vimeoPlayer = window.Vimeo ? new Vimeo.Player(videoPlayer) : null;
+
+  playButton.addEventListener("click", async () => {
+    try {
+      if (vimeoPlayer) {
+        await vimeoPlayer.play();
+      } else {
+        videoPlayer.contentWindow?.postMessage(JSON.stringify({ method: "play" }), "https://player.vimeo.com");
+      }
+      videoContainer.classList.add("is-playing");
+    } catch (error) {
+      videoContainer.classList.remove("is-playing");
+    }
+  });
+});
