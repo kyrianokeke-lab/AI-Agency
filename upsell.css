@@ -322,8 +322,8 @@ section.final-cta-section .final-cta-card > p.no-thanks-link { color: rgba(255, 
 .manual-vs-ai-section,
 .upgrade-section,
 .final-cta-section { background: linear-gradient(135deg, var(--navy) 0%, var(--forest) 100%); }
-.purchase-access-message { background: var(--warm-white); border-bottom: 1px solid rgba(199, 243, 107, .42); color: var(--navy); max-width: none; width: 100%; }
-.purchase-access-message-text { display: block; font-size: 20px; max-width: 650px; width: 100%; }
+.purchase-access-message { background: var(--warm-white); border-bottom: 1px solid rgba(199, 243, 107, .42); color: var(--navy); margin: 1px auto 17px; max-width: none; padding-left: 22px; padding-right: 22px; width: 100%; }
+.purchase-access-message-text { display: block; font-size: 23px; max-width: 650px; width: 100%; }
 .upsell-nav { background: rgba(247, 248, 242, .92); border-color: rgba(11, 42, 34, .12); box-shadow: 0 10px 28px rgba(11, 42, 34, .08); }
 .brand-symbol span { background: var(--navy); }
 .brand-symbol span:nth-child(2) { background: var(--lime); }
