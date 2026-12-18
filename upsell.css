@@ -481,6 +481,12 @@ section.final-cta-section .final-cta-card > p.no-thanks-link { color: rgba(255, 
   .final-cta-card h2 { font-size: 30px; }
   .upgrade-copy > p:last-child { font-size: 18px; }
   .upgrade-card li { font-size: 16px; }
+  .upgrade-price span { font-size: 16px; }
+  .upgrade-price b { font-size: 30px; }
   .guarantee-card > p:not(.section-kicker):not(.guarantee-close) { font-size: 16px; }
+  .guarantee-card .secondary-button { font-size: 17px; }
+  .final-cta-card { font-size: 20px; }
+  .final-cta-price { font-size: 28px; }
+  .final-cta-price span { font-size: 14px; }
   .final-cta-card > p:not(.section-kicker) { font-size: 16px; }
 }
