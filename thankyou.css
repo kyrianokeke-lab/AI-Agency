@@ -227,10 +227,12 @@
 
 @media (max-width: 700px) {
   .thankyou-hero { padding: 24px 18px 76px; }
-  .thankyou-card { margin-top: 48px; padding: 38px 24px; }
-  .thankyou-card h1 { font-size: 42px; }
-  .thankyou-intro { font-size: 20px; }
+  .thankyou-card { margin-top: 70px; padding: 38px 24px; }
+  .thankyou-congratulations .thankyou-kicker { font-size: 16px; margin-top: 0; }
+  .thankyou-card h1 { font-size: 30px; }
+  .thankyou-intro { font-size: 18px; }
   .thankyou-step p, .thankyou-help p { font-size: 16px; }
+  .thankyou-step:first-child p { font-size: 17px; }
   .thankyou-help { grid-template-columns: 1fr; }
   .thankyou-support-link { white-space: normal; }
 }
