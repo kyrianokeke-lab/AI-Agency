@@ -249,6 +249,9 @@ section.final-cta-section .final-cta-card > p.no-thanks-link { color: rgba(255, 
 }
 
 @media (max-width: 520px) {
+  html, body { max-width: 100%; overflow-x: hidden; }
+  .upsell-page, .upsell-page main, .upsell-page section, .hero-layout, .hero-copy, .finder-intro-copy, .demo-proof-copy, .niche-intro, .finder-benefits-copy, .manual-vs-ai-copy, .upgrade-copy { min-width: 0; }
+  img, iframe { max-width: 100%; }
   .upsell-nav { width: calc(100% - 24px); }
   .nav-status { font-size: 9px; }
   .upsell-hero { min-height: auto; padding: 92px 18px 70px; }
@@ -266,10 +269,11 @@ section.final-cta-section .final-cta-card > p.no-thanks-link { color: rgba(255, 
   .finder-intro-copy { margin-top: -20px; }
   .finder-intro-section h2 { font-size: clamp(2.8rem, 12vw, 4rem); }
   .finder-intro-lead { font-size: 20px; }
-  .finder-demo-placeholder { height: 270px; margin-top: 38px; }
+  .finder-demo-placeholder { aspect-ratio: 1.35; height: auto; margin-top: 38px; max-width: 100%; width: 100%; }
+  .finder-demo-placeholder img { height: 100%; max-width: 100%; width: 100%; }
   .finder-intro-divider { margin-top: 44px; }
   .secondary-button { margin-bottom: -40px; margin-top: 58px; }
-  .steps-intro-copy h2 { font-size: clamp(2.6rem, 11vw, 3.7rem); margin-top: -40px; }
+  .steps-intro-copy h2 { font-size: clamp(2.6rem, 11vw, 3.7rem); margin-top: -40px; max-width: min(303.23px, 100%); width: min(303.23px, 100%); }
   .finder-step-card, .finder-step-card:nth-child(even) { grid-template-columns: 1fr; }
   .finder-step-card:nth-child(even) .finder-step-copy, .finder-step-card:nth-child(even) .step-media-placeholder { grid-column: auto; grid-row: auto; }
   .finder-step-copy { padding: 28px 24px; }
@@ -277,7 +281,8 @@ section.final-cta-section .final-cta-card > p.no-thanks-link { color: rgba(255, 
   .client-gap-highlight { font-size: 20px; }
   .demo-proof-section, .niche-section { padding-bottom: 90px; padding-top: 90px; }
   .demo-proof-copy h2, .niche-intro h2 { font-size: clamp(2.5rem, 11vw, 3.7rem); }
-  .demo-video-placeholder { height: 280px; margin-top: 36px; }
+  .demo-video-placeholder { aspect-ratio: 16 / 9; height: auto; margin-left: auto; margin-right: auto; margin-top: 36px; max-width: 100%; width: 100%; }
+  .demo-video-placeholder iframe { height: 100%; max-width: 100%; width: 100%; }
   .niche-grid { gap: 10px; margin-top: 44px; }
   .niche-grid span { font-size: 13px; padding: 14px 10px; }
   .finder-benefits-section, .manual-vs-ai-section { padding-bottom: 90px; padding-top: 90px; }
@@ -440,7 +445,8 @@ section.final-cta-section .final-cta-card > p.no-thanks-link { color: rgba(255, 
 @media (max-width: 520px) {
   .desktop-only-copy { display: none; }
   .mobile-only-copy { display: inline; }
-  .purchase-access-message-text { font-size: 16px; margin-bottom: 15px; margin-top: 15px; }
+  .purchase-access-message { padding-bottom: 43px; padding-top: 50px; }
+  .purchase-access-message-text { font-size: 16px; margin-bottom: 15px; margin-top: 15px; max-width: 306px; width: 306px; }
   .hero-lead { font-size: 32px; max-width: 324px; }
   .hero-body { font-size: 18px; margin-top: 18px; }
   .feature-points li { font-size: 16px; }
@@ -455,7 +461,7 @@ section.final-cta-section .final-cta-card > p.no-thanks-link { color: rgba(255, 
   .finder-intro-section h2 { font-size: 30px; }
   #finder-intro-kicker { font-size: 12px; }
   .finder-intro-lead { font-size: 18px; }
-  .finder-intro-body { font-size: 16px; margin-top: 17px; }
+  #finder-intro-kicker + h2 + .finder-intro-lead + .finder-demo-placeholder + .finder-intro-body { font-size: 16px; margin-top: 17px; }
   .finder-intro-copy > .secondary-button { font-size: 16px; }
 
   .steps-intro-copy h2 { font-size: 30px; max-width: 303.23px; width: 303.23px; }
