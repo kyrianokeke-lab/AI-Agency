@@ -327,8 +327,10 @@ section.final-cta-section .final-cta-card > p.no-thanks-link { color: rgba(255, 
 .manual-vs-ai-section,
 .upgrade-section,
 .final-cta-section { background: linear-gradient(135deg, var(--navy) 0%, var(--forest) 100%); }
-.purchase-access-message { background: #E8EBD6; border-bottom: 1px solid rgba(199, 243, 107, .42); color: var(--navy); margin: 2px auto -1px; max-width: none; padding-left: 22px; padding-right: 22px; width: 100%; }
-.purchase-access-message-text { display: block; font-size: 23px; font-weight: 600; max-width: 650px; width: 100%; }
+.purchase-access-message { background: #FFD32C; border-bottom: 1px solid rgba(11, 42, 34, .18); color: var(--navy); flex-direction: column; gap: 4px; height: auto; margin: 2px auto -1px; max-width: none; min-height: 95.39px; padding-left: 22px; padding-right: 22px; width: 100%; }
+.purchase-access-message-text, .purchase-access-message-subtext { display: block; text-align: center; width: 100%; }
+.purchase-access-message-text { font-size: 20px; font-weight: 600; max-width: 650px; }
+.purchase-access-message-subtext { font-size: 16px; font-weight: 500; max-width: 900px; }
 .upsell-nav { background: rgba(247, 248, 242, .92); border-color: rgba(11, 42, 34, .12); box-shadow: 0 10px 28px rgba(11, 42, 34, .08); }
 .brand-symbol span { background: var(--navy); }
 .brand-symbol span:nth-child(2) { background: var(--lime); }
@@ -445,8 +447,10 @@ section.final-cta-section .final-cta-card > p.no-thanks-link { color: rgba(255, 
 @media (max-width: 520px) {
   .desktop-only-copy { display: none; }
   .mobile-only-copy { display: inline; }
-  .purchase-access-message { padding-bottom: 43px; padding-top: 50px; }
-  .purchase-access-message-text { font-size: 16px; margin-bottom: 15px; margin-top: 15px; max-width: 306px; width: 306px; }
+  .purchase-access-message { padding-bottom: 24px; padding-top: 24px; }
+  .purchase-access-message-text, .purchase-access-message-subtext { max-width: 306px; width: min(306px, 100%); }
+  .purchase-access-message-text { font-size: 16px; margin: 0; }
+  .purchase-access-message-subtext { font-size: 14px; }
   .hero-lead { font-size: 32px; max-width: 324px; }
   .hero-body { font-size: 18px; margin-top: 18px; }
   .feature-points li { font-size: 16px; }
