@@ -532,7 +532,7 @@ h1 { font-family: var(--display); font-size: 55.2px; letter-spacing: -0.06em; li
 .bundle-offer-list li::before { color: var(--lime); content: "✓"; font-weight: 800; left: 0; position: absolute; }
 .bundle-offer-urgency { color: var(--white); font-size: 27px; font-weight: 500; line-height: 1.35; margin: 54px auto 0; max-width: 600px; }
 .bundle-offer-urgency-detail { color: #CED3DE; font-size: 15px; margin-top: 6px; }
-.bundle-offer-section .hero-cta-button { background: #c7f36b; border-radius: 10px; color: var(--forest-deep); font-size: 22px; margin-top: 26px; }
+.bundle-offer-section .hero-cta-button { background: #c7f36b; border-radius: 10px; color: var(--forest-deep); font-size: 22px; margin-top: 100px; margin-bottom: -27px; }
 .guarantee-section .hero-cta-button { background: #f36b83; border-radius: 10px; font-size: 22px; margin-top: 32px; }
 .guarantee-section { background: #edf3eb; color: var(--forest-deep); padding: 130px 7vw 150px; }
 .guarantee-card { background: var(--white); border: 1px solid rgba(49,91,77,.2); border-radius: 28px; box-shadow: 0 28px 70px rgba(11,42,34,.1); margin: 0 auto; max-width: 900px; padding: 60px 50px; text-align: center; }
@@ -966,7 +966,7 @@ h1 { font-family: var(--display); font-size: 55.2px; letter-spacing: -0.06em; li
   .final-cta-offer-box .hero-cta-button { font-size: 18px; }
   .final-cta-payment { font-size: 14px; }
   .guarantee-section .hero-cta-button { font-size: 18px; }
-  .bundle-offer-section .hero-cta-button { font-size: 18px; max-width: 290px; width: 100%; }
+  .bundle-offer-section .hero-cta-button { font-size: 18px; margin-top: 26px; margin-bottom: 0; max-width: 290px; width: 100%; }
 
   .demo-copy > p:not(.section-kicker) { font-size: 18px; margin-top: 17px; }
   .product-intro-body .hero-cta-button { font-size: 18px; max-width: 268px; width: 100%; }
